@@ -2,7 +2,7 @@
 
 Welcome to the supplementary material for a Pan-Australian forced alignment model. This is a very early prototype which may have mixed results for some Australian languages. More data is required, both for testing and for re-training the model. In the meantime we are very interested to hear about your progress. 
 
-# Three Steps to aligned data:
+# Three (5) Steps to aligned data:
 
 * Step 1: The grapheme to phoneme rules
 * Step 2: Chunking the data so as to not overwhelm MAUS
